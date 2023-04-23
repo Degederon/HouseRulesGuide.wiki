@@ -1,1 +1,1 @@
-Welcome to the HouseRulesGuide wiki!
+Welcome to the Dege's Setup and Users guide featuring "House Rules" and much more.
