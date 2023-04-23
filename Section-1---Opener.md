@@ -1,0 +1,2 @@
+1.	Overview
+This guide was put together for you the player. It was inspired by my trying to get the utility working and it didn’t. Now it’s time to streamline your time and setup time so that you can use this wonderful utility called House Rules. You will see a lot of screen captures along the way to make your journey more useful and get the utility installed. Follow the directions carefully and I will be sure to give you little bits of important information along the way.
